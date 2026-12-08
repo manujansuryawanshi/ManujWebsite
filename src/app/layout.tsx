@@ -1,29 +1,14 @@
 import type { Metadata, Viewport } from "next";
-import { Space_Grotesk, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
 
-const spaceGrotesk = Space_Grotesk({
-  variable: "--font-space-grotesk",
-  subsets: ["latin"],
-  display: "swap",
-  weight: ["300", "400", "500", "600", "700"],
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-jetbrains-mono",
-  subsets: ["latin"],
-  display: "swap",
-  weight: ["400", "500", "600", "700"],
-});
-
 export const metadata: Metadata = {
   title: {
-    default: "Manujan Suryawanshi — XR Designer | 3D Generalist | Game Design",
+    default: "Manujan Suryawanshi — XR Designer & Game Designer",
     template: "%s | Manujan Suryawanshi",
   },
-  description: "XR Designer, 3D Generalist, and Game Designer creating immersive experiences. Portfolio featuring VR/AR games, 3D art, simulations, and interactive installations.",
-  keywords: ["XR Designer", "3D Generalist", "Game Design", "VR", "AR", "Unity", "Unreal Engine", "Immersive Media", "Portfolio"],
+  description: "XR Designer, 3D Generalist, and Game Designer creating immersive experiences.",
+  keywords: ["XR Designer", "3D Generalist", "Game Design", "VR", "AR", "Unity", "Unreal Engine"],
   authors: [{ name: "Manujan Suryawanshi" }],
   creator: "Manujan Suryawanshi",
   publisher: "Manujan Suryawanshi",
@@ -32,8 +17,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: "https://manujansportfolio.vercel.app",
-    siteName: "Manujan Suryawanshi Portfolio",
-    title: "Manujan Suryawanshi — XR Designer | 3D Generalist | Game Design",
+    siteName: "Manujan Suryawanshi",
+    title: "Manujan Suryawanshi — XR Designer & Game Designer",
     description: "XR Designer, 3D Generalist, and Game Designer creating immersive experiences.",
     images: [
       {
@@ -46,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Manujan Suryawanshi — XR Designer | 3D Generalist | Game Design",
+    title: "Manujan Suryawanshi — XR Designer & Game Designer",
     description: "XR Designer, 3D Generalist, and Game Designer creating immersive experiences.",
     images: ["/images/profile/portrait.webp"],
   },
@@ -57,8 +42,8 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#fafafa" },
-    { media: "(prefers-color-scheme: dark)", color: "#0a0a0f" },
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#000000" },
   ],
   width: "device-width",
   initialScale: 1,
@@ -67,7 +52,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${spaceGrotesk.variable} ${jetbrainsMono.variable} h-full antialiased`} suppressHydrationWarning>
+    <html lang="en" className="h-full antialiased" suppressHydrationWarning>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />

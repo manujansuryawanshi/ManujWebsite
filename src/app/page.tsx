@@ -1,10 +1,6 @@
 import { Navigation } from "@/components/Navigation";
 import { Hero } from "@/components/Hero";
-import { Work } from "@/components/Work";
-import { About } from "@/components/About";
-import { Skills } from "@/components/Skills";
-import { ThreeDViewer } from "@/components/ThreeDViewer";
-import { Contact } from "@/components/Contact";
+import { FeaturedWork } from "@/components/FeaturedWork";
 import { Footer } from "@/components/Footer";
 
 export default function Home() {
@@ -13,11 +9,7 @@ export default function Home() {
       <Navigation />
       <main className="flex-1" id="main-content">
         <Hero />
-        <Work />
-        <About />
-        <Skills />
-        <ThreeDViewer />
-        <Contact />
+        <FeaturedWork />
       </main>
       <Footer />
     </div>
